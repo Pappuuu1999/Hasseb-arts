@@ -5,6 +5,9 @@ import { componentTagger } from "lovable-tagger";
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
+  // Use relative asset paths in the build so `dist/` can be served from
+  // subpaths or file servers without rewriting absolute URLs.
+  base: './',
   server: {
     host: "::",
     port: 8080,
